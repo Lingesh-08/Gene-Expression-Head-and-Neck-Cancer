@@ -1,0 +1,43 @@
+{
+  "genes_in_order": [
+    "ABCG2",
+    "GSK3B",
+    "STAT3",
+    "CCR5",
+    "XPC",
+    "VEGFA",
+    "SLC10A1",
+    "CXCL8",
+    "TGM2",
+    "RB1",
+    "JUN",
+    "TPF53",
+    "CDK2",
+    "CDKN1A",
+    "MAPK8",
+    "CAS9",
+    "AURKA",
+    "BAX",
+    "CXCL12",
+    "SLC7A5",
+    "IL-6",
+    "PTEN",
+    "AXL",
+    "MSH2"
+  ],
+  "drugs": [
+    "PTX",
+    "CDDP",
+    "DTX",
+    "MTX",
+    "5-FU"
+  ],
+  "models": [
+    "ExtraTrees",
+    "SVR",
+    "CatBoost"
+  ],
+  "combination": "mean of the 3",
+  "target": "treated Ct (raw)",
+  "features": "24 Control Ct (raw)"
+}
